@@ -1,3 +1,5 @@
+archived!
+
 # Redbase Plugin
 
 Redbase Plugin is a middleware for [Traefik](https://github.com/traefik/traefik) that redirects according to records in an SQLite database served by a Redbase daemon from https://hub.docker.com/r/vtacquet/redbase
